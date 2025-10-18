@@ -1,0 +1,6 @@
+Server [localhost]:
+Database [postgres]:
+Port [5432]:
+Username [postgres]:
+\c Covid19
+\copy "Covid19Casos" FROM 'C:\\Users\\LENOVO\\Downloads\\covid19\\Covid19Casos.csv' DELIMITER ',' CSV HEADER ENCODING 'LATIN1'
